@@ -2570,6 +2570,66 @@
       "join_method": "#Velleフォトコン をつけてXに投稿。",
       "source": "https://x.com/kommma_/status/2125070715221410139",
       "info": "被写体の同意が必要。NSFW表現は控えること。VRChat内で撮影。レタッチ自由。"
+    },
+    {
+      "event_name": "BLVKフォトコン",
+      "start date": "2026-12-01T00:00:00+09:00",
+      "end date": "2026-12-20T23:59:59+09:00",
+      "description": "BLVKの衣装を着用した写真のコンテスト。最優秀賞10,000円分など豪華賞品。",
+      "organizer": "@BLVK_Collection",
+      "join_method": "BLVKの衣装を着用してVRChat内で撮影し、Xに #BLVKフォトコン を付けて投稿。",
+      "source": "https://x.com/BLVK_Collection/status/2127681610120106173",
+      "info": "Unity撮影不可。AI使用禁止。複数人撮影は代表者のみ。レタッチ・ギミック可。"
+    },
+    {
+      "event_name": "ふゆのミルフィちゃんフォトコン2026",
+      "start date": "2026-12-01T00:00:00+09:00",
+      "end date": "2026-12-26T23:59:59+09:00",
+      "description": "ミルフィちゃん集会の冬フォトコン。サンプルアバター可。賞品BOOTHギフト最大5000円分。",
+      "organizer": "@MilfyChanShukai",
+      "join_method": "#ふゆのミルフィちゃんフォトコン2026 を付けてXに投稿。1人4枚まで。応募期間中に撮った写真。",
+      "source": "https://x.com/MilfyChanShukai/status/2127234914571460814",
+      "info": "MMD/Unity不可。過度な加工・AI不可。NSFW不可。顔が写らなくても特徴でわかればOK。詳細はリプライのリンク。"
+    },
+    {
+      "event_name": "第12回ゆるフォトコン",
+      "start date": "2026-11-29T00:00:00+09:00",
+      "end date": "2026-12-14T23:59:59+09:00",
+      "description": "「冬-Winter-」をテーマに、感じた冬を一枚の写真で表現するフォトコン。大賞3作品にBOOTHギフト2,000円分とトロフィー、ゆるフォト賞24作品。",
+      "organizer": "@YuruPhoto_ (主催:駄狐こん@psk_esk)",
+      "join_method": "#ゆるフォトコン をつけて投稿。詳細は添付画像・リプ欄確認。",
+      "source": "https://x.com/YuruPhoto_/status/2126966437784977710",
+      "info": "AIによる大幅加筆・画像生成・再生成は応募不可。レタッチ・ギミック・Unity可。入賞作品はゆるフォト交流会ワールドに掲示。"
+    },
+    {
+      "event_name": "美少夫倶楽部1000人記念 かわいい男性アバターフォトコンテスト",
+      "start date": "2026-12-01T00:00:00+09:00",
+      "end date": "2026-12-22T23:59:59+09:00",
+      "description": "かわいい男性アバターのフォトコンテスト。最優秀賞男性アバター1体7,000円など。",
+      "organizer": "@bisyoufu_club",
+      "join_method": "公式アカウントをフォローし、アバター名と #びしょくらフォトコン #美少夫倶楽部 を記載して投稿。いいねで完了。",
+      "source": "https://x.com/bisyoufu_club/status/2127764668106309895",
+      "info": "女性明記アバター除外。無性別は男性改変可。1人4枚まで。AI加工不可。軽微な加工可。"
+    },
+    {
+      "event_name": "交流グループ『カイファン！』第一回写真コンテスト",
+      "start date": "2026-12-01T00:00:00+09:00",
+      "end date": "2026-12-25T23:59:59+09:00",
+      "description": "テーマは「クリスマス」。最優秀賞はBOOTHギフト7,000円分、個人賞2名は各3,000円分。",
+      "organizer": "カイ＠DJ声帯 @kai_VRCeveryda3",
+      "join_method": "Xに #カイファンフォトコン を付けて投稿。1人2枚まで。",
+      "source": "https://x.com/kai_vrceveryda3/status/2127735009687851035?a=L_g1kL9G9pOTZWL3NCo&s=46",
+      "info": "NSFW/性的・暴力表現は禁止です！また、AIを使用した写真、版権アバターを使用した写真は禁止です！"
+    },
+    {
+      "event_name": "セルモラフォトコン",
+      "start date": "2026-12-01T00:00:00+09:00",
+      "end date": "2026-12-31T23:59:59+09:00",
+      "description": "セルモラの魅力を引き出した写真を募集するフォトコン。セルモラ賞・アザラシ賞・愛好家賞。アバター作者ACROによるアイコンイラストをプレゼント。",
+      "organizer": "セルモラ愛好家 @Selmora_LOVE",
+      "join_method": "Xに #セルモラフォトコン を付けて投稿し、固定ポスト記載のGoogleフォームから提出。",
+      "source": "https://x.com/Selmora_LOVE",
+      "info": "応募枚数の制限なし。VRChat内で撮影した写真に限る。"
     }
   ],
   "weekly_recurring_events": {
