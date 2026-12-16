@@ -2690,6 +2690,66 @@
       "join_method": "Xに #エクちゃんクリスマスフォトコン を付けて投稿。1人3枚まで。連作はそれぞれ1枚として数え、組写真も可。",
       "source": "https://x.com/Eku3D_Photo/status/2127608488226681200?a=qMuqFVHi3TWzKnaKMMM&s=19",
       "info": "VRChat（PC・Mobile）、Unity、その他DCCツールなど撮影方法は不問。レタッチ可。AIによるレタッチ・再生成などAI使用は禁止。NSFW・暴力・性的表現、MMDワールドで撮影した画像は禁止。指定タグなし・枚数超過は無効。使用素材・ワールドの権利を確認すること。規約で禁止されたアイテムは賞品にできない。投稿作品はワールド内に掲示される場合あり。規定は予告なく変更される場合あり。問い合わせは主催者へのDM。"
+    },
+    {
+      "event_name": "第7回ぶいちゃコーデフォトコンテスト",
+      "start date": "2026-12-12T00:00:00+09:00",
+      "end date": "2027-02-08T23:59:59+09:00",
+      "description": "アバターや服装が見える写真を募集。最優秀賞20,000円、優秀賞商品1点、16部門賞あり。サイト投稿またはX投稿。",
+      "organizer": "@vrc_style",
+      "join_method": "サイト「みんなのコーデ」から投稿、またはXに #ぶいちゃコーデ と部門ハッシュタグを付けて投稿。",
+      "source": "https://x.com/vrc_style/status/2131662956421365793",
+      "info": "アバター・衣装の利用規約遵守。投稿数制限なし。複数人OK。部門賞複数参加OK。X投稿は見逃しの可能性あり。"
+    },
+    {
+      "event_name": "Nixちゃん二周年生誕祭フォトコン",
+      "start date": "2026-12-12T00:00:00+09:00",
+      "end date": "2027-01-17T23:59:59+09:00",
+      "description": "来年1月のNixちゃん二周年を記念したフォトコンテスト。Nixちゃんの写真を募集。サンプル賞あり。",
+      "organizer": "【公式】Nixちゃん集会 (@NixchanShukai)",
+      "join_method": "Xに #Nixちゃん二周年生誕祭フォトコン を付けて写真を投稿。",
+      "source": "https://x.com/NixchanShukai/status/2131750922522890594",
+      "info": "一人何枚でもOK。複数人撮影は代表者のみ投稿。Nixちゃん以外のアバター映り込みNG。撮影ギミック(VL2,APS等)・レタッチOK。Unity撮影・画像生成・合成・AI使用NG。受賞作は集会ワールドに掲載予定。サンプル賞はサンプルのみ映る写真、サンプル内メニュー以外のギミック禁止。"
+    },
+    {
+      "event_name": "スフォルザンドフォトコンテスト",
+      "start date": "2026-12-12T00:00:00+09:00",
+      "end date": "2027-01-09T23:59:59+09:00",
+      "description": "スフォルザンドのサンプルアバターを使ったフォトコンテスト。参加者全員に勿忘草イヤリングプレゼント。受賞者5名に本体プレゼント。",
+      "organizer": "おとぎ かたり 3D (@katari_vrchat)",
+      "join_method": "サンプルアバターで撮影し、Xに #スフォルザンドフォトコン を付けて投稿。サンプルは「Otogi Katari sample world」で入手。",
+      "source": "https://x.com/katari_vrchat/status/2131314593339474072",
+      "info": "受賞者にはXのDMでギフト。参加者はDMを送った方にプレゼント。詳細は画像およびリプライ参照。"
+    },
+    {
+      "event_name": "レピちゃんフォトコン",
+      "start date": "2026-12-12T00:00:00+09:00",
+      "end date": "2026-12-25T23:59:59+09:00",
+      "description": "レピちゃん集会のフォトコンテスト。サンプルアバターでも参加可。",
+      "organizer": "レピちゃん集会 (@RepiChanShukai)",
+      "join_method": "詳細は告知ポストのリンク先ウェブページを参照。応募タグは #レピちゃんフォトコン および #でふぉレピちゃんフォトコン 。",
+      "source": "https://x.com/RepiChanShukai/status/2131758870204997664",
+      "info": "詳細は告知ポストのリンク先ウェブページを確認。サンプル参加可。"
+    },
+    {
+      "event_name": "第2回BLフォトコン",
+      "start date": "2026-12-15T00:00:00+09:00",
+      "end date": "2027-01-15T23:59:59+09:00",
+      "description": "BL写真。最優秀賞3,000円分、たんたん賞1,000円分、参加賞抽選でBL PAIR POSE。",
+      "organizer": "@tantanVRC",
+      "join_method": "Xに #第二回BLフォトコン を付けて投稿。期間中は何度でも応募可。",
+      "source": "https://x.com/tantanVRC/status/2132762611095687569",
+      "info": "甘々・切ない・かっこいいなど自由。詳細画像参照。"
+    },
+    {
+      "event_name": "アンドエスティメタバース記念フォトコン",
+      "start date": "2026-12-12T00:00:00+09:00",
+      "end date": "2026-12-26T23:59:59+09:00",
+      "description": "新作「and ST 2026 AW Mellow Loop」着画。最大2名を次回アンバサダー枠招待。",
+      "organizer": "@andst_metaverse",
+      "join_method": "Xに #アンドエスティメタバース を付けて、新作「and ST 2026 AW Mellow Loop」の着用写真を投稿。",
+      "source": "https://x.com/andst_metaverse/status/2131648327162933249",
+      "info": "対応アバター拡大記念。12アバター対応。"
     }
   ],
   "weekly_recurring_events": {
